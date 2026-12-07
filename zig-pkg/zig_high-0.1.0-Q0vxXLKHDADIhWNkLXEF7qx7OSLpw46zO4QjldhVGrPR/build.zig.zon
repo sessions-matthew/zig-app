@@ -1,0 +1,39 @@
+.{
+    .name = .zig_high,
+    .version = "0.1.0",
+    .fingerprint = 0x396f07b65cf14b43,
+    .minimum_zig_version = "0.17.0",
+    .dependencies = .{
+        .bdwgc = .{
+            .url = "https://github.com/ivmai/bdwgc/releases/download/v8.2.12/gc-8.2.12.tar.gz",
+            .hash = "N-V-__8AACUkSACiMzkCmSOyQUGpGAhc9L69PB0rjkOJadRZ",
+            .lazy = true,
+        },
+        .mimalloc = .{
+            .url = "https://github.com/microsoft/mimalloc/archive/refs/tags/v2.1.9.tar.gz",
+            .hash = "N-V-__8AADJjSwA1c9JkRC2GbJVTcVCde0c_mGpIA1DHipDx",
+            .lazy = true,
+        },
+        .utf8proc = .{
+            .url = "https://github.com/JuliaStrings/utf8proc/archive/refs/tags/v2.12.0.tar.gz",
+            .hash = "N-V-__8AAN38JQBY3uhz5XRkjGwO6QSeKDjejYE6obwyAMRZ",
+            .lazy = true,
+        },
+        .pcre2 = .{
+            .url = "https://github.com/PCRE2Project/pcre2/releases/download/pcre2-10.47/pcre2-10.47.tar.gz",
+            .hash = "N-V-__8AACsQywA1qZl4dK3isABg_LNVPkGMNSazpGJqiNfE",
+            .lazy = true,
+        },
+    },
+    .paths = .{
+        "LICENSE",
+        "README.md",
+        "AGENTS.md",
+        "build.zig",
+        "build.zig.zon",
+        "src",
+        "tests",
+        "examples",
+        "compiler/ensure_compiler.zig",
+    },
+}

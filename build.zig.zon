@@ -1,0 +1,13 @@
+.{
+    .name = .zig_app,
+    .fingerprint = 0x74dc13fdaa417ac9,
+    .version = "0.1.0",
+    .minimum_zig_version = "0.17.0",
+    .dependencies = .{
+        .zig_high = .{
+            .path = "git+https://github.com/sessions-matthew/zig-high#1a5fec2377188d1bb886465a210b9f77dad1e46c",
+        },
+        .translate_c = .{ .path = "git+https://github.com/sessions-matthew/translate-c#2779ebe68abef935169cc0d28b718ddf94b49437", },
+    },
+    .paths = .{ "build.zig", "build.zig.zon", "src", "tests", "examples", "vendor", "README.md", "LICENSE" },
+}

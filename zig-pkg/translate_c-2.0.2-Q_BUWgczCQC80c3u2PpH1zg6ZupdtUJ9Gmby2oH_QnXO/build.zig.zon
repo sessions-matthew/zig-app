@@ -1,0 +1,27 @@
+.{
+    .name = .translate_c,
+
+    .version = "2.0.2",
+
+    .fingerprint = 0x1c84f6455a54f043, // Changing this has security and trust implications.
+
+    .minimum_zig_version = "0.17.0",
+
+    .dependencies = .{
+        .aro = .{
+            .url = "git+https://github.com/sessions-matthew/arocc?ref=backport/zig-0.17.x-fixes#f1f302972151e153163e9cb344c12de42283666c",
+            .hash = "aro-1.0.0-zsf-JSD1QkKONwCSJZa-hlMMMmKw_J8_uw6u-4njiGSCzm_L",
+        },
+    },
+
+    .paths = .{
+        "build",
+        "build.zig",
+        "build.zig.zon",
+        "src",
+        "lib",
+        "test/cases.zig",
+        "LICENSE",
+        "README.md",
+    },
+}
