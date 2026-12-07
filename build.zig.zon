@@ -5,9 +5,13 @@
     .minimum_zig_version = "0.17.0",
     .dependencies = .{
         .zig_high = .{
-            .path = "git+https://github.com/sessions-matthew/zig-high#1a5fec2377188d1bb886465a210b9f77dad1e46c",
+            .url = "git+https://github.com/sessions-matthew/zig-high#1a5fec2377188d1bb886465a210b9f77dad1e46c",
+            .hash = "zig_high-0.1.0-Q0vxXLKHDADIhWNkLXEF7qx7OSLpw46zO4QjldhVGrPR",
         },
-        .translate_c = .{ .path = "git+https://github.com/sessions-matthew/translate-c#2779ebe68abef935169cc0d28b718ddf94b49437", },
+        .translate_c = .{
+            .url = "git+https://github.com/sessions-matthew/translate-c#2779ebe68abef935169cc0d28b718ddf94b49437",
+            .hash = "translate_c-2.0.2-Q_BUWgczCQC80c3u2PpH1zg6ZupdtUJ9Gmby2oH_QnXO",
+        },
     },
     .paths = .{ "build.zig", "build.zig.zon", "src", "tests", "examples", "vendor", "README.md", "LICENSE" },
 }
