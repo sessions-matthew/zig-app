@@ -5,8 +5,8 @@
     .minimum_zig_version = "0.17.0",
     .dependencies = .{
         .zig_high = .{
-            .url = "git+https://github.com/sessions-matthew/zig-high#1a5fec2377188d1bb886465a210b9f77dad1e46c",
-            .hash = "zig_high-0.1.0-Q0vxXLKHDADIhWNkLXEF7qx7OSLpw46zO4QjldhVGrPR",
+            .url = "git+https://github.com/sessions-matthew/zig-high#a063052130da60ec42ad8219ccf79db59eed76cc",
+            .hash = "zig_high-0.1.0-Q0vxXOCZDABFe2PACOrJ5p5_kEIfd5ftO8V7cbEVvqaB",
         },
         .translate_c = .{
             .url = "git+https://github.com/sessions-matthew/translate-c#2779ebe68abef935169cc0d28b718ddf94b49437",
